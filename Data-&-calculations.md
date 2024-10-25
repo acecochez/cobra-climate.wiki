@@ -12,9 +12,9 @@
 * CO2/hr _other _social media (mobile): `110g`
 
 ## PC/Laptop calculations:
-* CO2/hr _watching videos _(PC): 55g
-* CO2/hr _online work_ (PC): 330g
-* CO2/hr _gaming_ (PC): 500
+* CO2/hr _watching videos _(PC): `55g`
+* CO2/hr _online work_ (PC): `330g`
+* CO2/hr _gaming_ (PC): `500`
 
 
 # Calculations
